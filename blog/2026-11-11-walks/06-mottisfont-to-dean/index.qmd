@@ -8,7 +8,7 @@ date: 2026-11-29
 categories: [walks]
 citation:
   url: https://ab604.uk/blog/2026-11-11-walks/06-mottisfont-to-dean/
-draft: true
+draft: false
 toc: true
 image: img/mottisfont-to-dean-route.webp
 image-alt: "Ordnance Survey map of the route in the Test Valley. It starts at Mottisfont and Dunbridge station, heads north past Mottisfont Abbey and through the woods to Lockerley Hall and East Tytherley, then turns west through Frenchmoor, south past Pug's Hole Farm and west past Park Farm to finish at West Dean station."
