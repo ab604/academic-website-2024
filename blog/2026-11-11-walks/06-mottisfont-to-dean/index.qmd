@@ -1,0 +1,89 @@
+---
+title: "Mottisfont to West Dean"
+description: "*Part of my [Autumn and Winter Walks 2026/27](../index.qmd).*"
+author:
+  - name: Alistair Bailey
+    url: https://ab604.uk
+date: 2026-11-29
+categories: [walks]
+citation:
+  url: https://ab604.uk/blog/2026-11-11-walks/06-mottisfont-to-dean/
+draft: true
+toc: true
+image: img/mottisfont-to-dean-route.webp
+image-alt: "Ordnance Survey map of the route in the Test Valley. It starts at Mottisfont and Dunbridge station, heads north past Mottisfont Abbey and through the woods to Lockerley Hall and East Tytherley, then turns west through Frenchmoor, south past Pug's Hole Farm and west past Park Farm to finish at West Dean station."
+resources:
+  - "gpx/*.gpx"
+---
+
+**Sunday 29^th^ November 2026**
+
+As it had been raining non-stop for about 24 hours, I got up on Sunday with the intention of doing a morning walk rather than a full day. It was misty, but the sun was just starting to burn through (@fig-dean-01, @fig-dean-02). However, a signalling problem meant the trains weren't running, so I went home and came back out at 1230.
+
+This walk is another variation on a walk I have done a lot - walking the area between Mottisfont and Dunbridge and West Dean. It's just over the border into Wiltshire between Southampton and Salisbury. The train takes about 20 minutes from my nearest station Millbrook. There's only one train an hour which is the only downside. This time I went from Mottisfont towards Dean via Tytherly, a hamlet I'd not visited before, on a 11.3 km (7 miles) route (@fig-dean-map).
+
+It was much less muddy than I was expecting, and there's still a far amount of leaves on the trees giving colour (@fig-dean-11) . The route goes through a mixture of open countryside (@fig-dean-20) and woodlands. There were two fields with cows in, which I generally try to avoid, but they ignored me. The church at Tytherly is worth a look and has a huge redwood tree outside that was planted in 1887 and now towers over the church (@fig-dean-15). I took my binoculars this time as this is a good area for birds, and I saw maybe a dozen red kites, buzzards and all the usual suspects in terms of blue tits, great tits, long-tailed tits and robins. Previously I've seen stone chats, red starts and even a Hobby. I also saw some deer as usual.
+
+I managed to miss the footpath at Frenchmoor Copse and had to climb over a fence to rejoin it. And because I dallied looking at things, I had to yomp the last 2 km in order to make my train at 1620 home. Sunset was 1604.
+
+I ended up walking about 12.5 km (8 miles) and was home by 1700.
+
+[OS Maps Mottisfont to West Dean](https://explore.osmaps.com/route/34708380/mottisfont-to-west-dean-113km?lat=51.04988&lon=-1.60752&zoom=12.7928&style=TopoAuto&type=2d)
+
+[Download the GPX file](gpx/MottisfonttoWestDean.gpx){download="MottisfonttoWestDean.gpx"}
+
+![Map of route from Mottisfont to West Dean. Grey is the plotted route, with the orange showing where I deviated from the route.](img/mottisfont-to-dean-route.webp){#fig-dean-map fig-alt="Ordnance Survey map of the route in the Test Valley. It starts at Mottisfont and Dunbridge station, heads north past Mottisfont Abbey and through the woods to Lockerley Hall and East Tytherley, then turns west through Frenchmoor, south past Pug's Hole Farm and west past Park Farm to finish at West Dean station."}
+
+![A foggy start in Southampton.](img/PXL_20261129_085844691.webp){#fig-dean-01 fig-alt="A quiet residential street in fog, with parked cars, the sun a pale white disc above the rooftops and the branches of a tree with a few yellow leaves overhanging from the top right."}
+
+![The cranes at the docks poking out of the fog.](img/PXL_20261129_090817596.webp){#fig-dean-02 fig-alt="The tops of two tall container cranes, tipped with red lights, rising out of a bank of fog into a clear blue sky, with an overhead wire across the top and a dark hedge at the bottom."}
+
+![The River Dun near Mottisfont.](img/PXL_20261129_133157868.webp){#fig-dean-03 fig-alt="A small, fast-flowing river curving between overgrown banks, with a fallen branch reaching into the water, autumn trees on the left and an electricity pylon in a field on the right under a blue sky."}
+
+![Muddy at the field gate, but lovely once out in the open.](img/PXL_20261129_133301531.webp){#fig-dean-04 fig-alt="A patch of churned mud and a puddle in the foreground giving way to a green field that rises to a line of oaks in autumn colours, under a blue sky with white cloud."}
+
+![Looking back across the valley.](img/PXL_20261129_133632396.webp){#fig-dean-05 fig-alt="A wide green field in the foreground with a line of bare trees and a dark wooded ridge beyond, under a sky of white cloud with the bright sun shining through on the left."}
+
+![Looking up into an old oak.](img/PXL_20261129_134039395.webp){#fig-dean-06 fig-alt="Looking straight up into the twisting branches of an oak tree with orange-brown autumn leaves against a clear blue sky."}
+
+![The National Trust's Millennium Orchard at Mottisfont. The trees are bare now, but one can sample lots of delicious apples and pears when they are in season. ](img/PXL_20261129_135534577.webp){#fig-dean-07 fig-alt="Rows of small, mostly bare fruit trees in rough grass, with a picnic bench in the middle, a green sign reading Welcome to The Millennium Orchard on the right and a black metal railing in the foreground."}
+
+![Through the village of Mottisfont.](img/PXL_20261129_135655993.webp){#fig-dean-08 fig-alt="A narrow lane running between an old brick wall on the left and a long red-brick barn with a mossy tiled roof on the right, with a 30 mph sign, bare trees and a blue sky with white cloud."}
+
+![Across the fields with winter crops coming through.](img/PXL_20261129_140307719.webp){#fig-dean-09 fig-alt="Rows of young green shoots in a stony field running towards a white house among tall poplars and autumn trees, with a chalk scar on a distant hill and a blue sky full of white cloud."}
+
+![Sunbeams breaking through the clouds. There were four or five Red Kites circling this field.](img/PXL_20261129_141754553.webp){#fig-dean-10 fig-alt="A huge sky of grey and white cloud with patches of blue, rays of sunlight breaking through near the horizon, over a dark green field and a line of trees with a pylon on the left."}
+
+![Golden beech trees in the woods.](img/PXL_20261129_142607617.webp){#fig-dean-11 fig-alt="Beech trees with dark trunks and bright yellow leaves in woodland, with a floor of brown fallen leaves and orange bracken, and glimpses of blue sky through the canopy."}
+
+![Parkland near Lockerley Hall.](img/PXL_20261129_143053714.webp){#fig-dean-12 fig-alt="A broad green field with scattered mature trees in autumn colour, a hedge and trees along the left, a wooden fence in the middle distance and a blue sky with large white clouds."}
+
+![A dead tree lit up in the afternoon sun.](img/PXL_20261129_144834077.webp){#fig-dean-13 fig-alt="The pale, bare skeleton of a dead tree with twisting branches, lit golden by low sun against a blue sky with a white cloud, rising above a tangle of dark bare hedge."}
+
+![A path across the fields.](img/PXL_20261129_150107418.webp){#fig-dean-14 fig-alt="A faint path trodden through a green field leading towards bare trees and a hedge, with a small leafless tree on the right and a blue sky with soft white clouds."}
+
+![St Peter's Church, East Tytherley, and its giant redwood.](img/PXL_20261129_150917647.webp){#fig-dean-15 fig-alt="A flint church with a small tower and spire, silhouetted against a glowing sky, beside dark yews and a very tall conifer, with a tarmac drive curving across grass in the foreground."}
+
+![Inside St Peter's, looking towards the altar.](img/PXL_20261129_151209035.webp){#fig-dean-16 fig-alt="A whitewashed chancel with a dark timber roof, three narrow stained glass windows above a carved stone reredos, a patterned altar cloth, a brass candle chandelier and red kneelers along the altar rail."}
+
+![Inside St Peter's, looking back down the nave.](img/PXL_20261129_151257965.webp){#fig-dean-17 fig-alt="A long nave with dark wooden pews either side of a green carpeted aisle leading to a stone font, under an arched timber roof, with organ pipes on the left and a single stained glass window at the far end."}
+
+![The sun starting to go down.](img/PXL_20261129_151803488.webp){#fig-dean-18 fig-alt="A green field in the foreground and a ploughed field beyond, with a line of bare trees on the left, and the low sun glowing through a gap in a wide band of grey and golden cloud."}
+
+![Sunset over a stony field near Frenchmoor.](img/PXL_20261129_152108913.webp){#fig-dean-19 fig-alt="A wide, flinty ploughed field stretching to a line of trees, with the setting sun glowing yellow on the horizon under heavy grey and white cloud with patches of blue."}
+
+![The last of the sun lighting up the field.](img/PXL_20261129_152633628.webp){#fig-dean-20 fig-alt="A ploughed field full of pale flints glowing orange in low sunlight, with a long line of bare trees on the horizon under a blue sky with streaks of grey cloud."}
+
+![Heading towards the sunset.](img/PXL_20261129_152839868.webp){#fig-dean-21 fig-alt="A grassy path running beside a clump of bare trees, with the sun setting behind them and a sky of golden and white cloud with patches of blue."}
+
+![Dusk over the valley.](img/PXL_20261129_154929648.webp){#fig-dean-22 fig-alt="A broad green field scattered with fallen leaves and a puddle, with a lone tree in the distance, wooded hills on the horizon and a soft grey and pink evening sky."}
+
+![The track down towards West Dean.](img/PXL_20261129_160054205.webp){#fig-dean-23 fig-alt="A straight concrete farm track between two clipped hedges, with telegraph poles and wires running alongside, under a heavy grey sky with a pale patch of light on the left."}
+
+![Christmas lights in West Dean.](img/PXL_20261129_161640025.webp){#fig-dean-24 fig-alt="A village road at dusk with a long hedge covered in warm white fairy lights, red-brick houses, a church spire in the background and a pale blue overcast sky."}
+
+![Back past the docks on the train home.](img/PXL_20261129_164302079.webp){#fig-dean-25 fig-alt="A view across railway tracks to a floodlit car park full of new vehicles at the docks, with stacks of shipping containers and container cranes silhouetted against a deep blue evening sky crossed by wires."}
+
+------------------------------------------------------------------------
+
+[← Previous: Yarmouth to Freshwater](../05-yarmouth-to-freshwater/index.qmd) · [All walks](../index.qmd)

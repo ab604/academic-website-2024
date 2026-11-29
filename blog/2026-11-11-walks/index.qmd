@@ -50,7 +50,8 @@ Each walk has its own page with photos, a route map and the GPX file. Click a wa
       "#sec-walk-02": "02-east-meon-to-alresford/",
       "#sec-walk-03": "03-whitchurch-to-andover/",
       "#sec-walk-04": "04-reading-green-park-to-mortimer/",
-      "#sec-walk-05": "05-yarmouth-to-freshwater/"
+      "#sec-walk-05": "05-yarmouth-to-freshwater/",
+      "#sec-walk-06": "06-mottisfont-to-dean/"
     };
     var target = pages[window.location.hash];
     if (target) window.location.replace(target);
