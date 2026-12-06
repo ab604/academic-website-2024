@@ -1,0 +1,153 @@
+---
+title: "Southbourne to Chichester"
+description: "*Part of my [Autumn and Winter Walks 2026/27](../index.qmd).*"
+author:
+  - name: Alistair Bailey
+    url: https://ab604.uk
+date: 2026-12-05
+categories: [walks]
+citation:
+  url: https://ab604.uk/blog/2026-11-11-walks/07-southbourne-to-chichester/
+draft: false
+toc: true
+image: img/southbourne-to-chichester-route.webp
+image-alt: "Ordnance Survey map of the route around Chichester Harbour. It starts at Southbourne station, heads south to Prinsted and follows the shore east past Chidham Point, loops north through Chidham and around the head of the Bosham Channel, then down to Bosham and east across the fields to Fishbourne, finishing at Chichester station."
+resources:
+  - "gpx/*.gpx"
+---
+
+**Saturday 5^th^ December 2026**
+
+My first walk of Winter and everything was very muted, the colours and the sounds, other than the usual sounds of humans and human activity. This is [Saturday Walkers Club Route 37](https://www.walkingclub.org.uk/walk/southbourne-to-chichester/) that I'd not done before from [Southbourne](https://en.wikipedia.org/wiki/Southbourne,_West_Sussex) to [Chichester](https://en.wikipedia.org/wiki/Chichester) in West Sussex. A 50 minute train ride from Southampton, when they are working. Southern are very unreliable and needless to say my first train home was cancelled.
+
+The first part of the route follows the shoreline of [Chichester's tidal harbour](https://en.wikipedia.org/wiki/Chichester_Harbour) via Chidham to Bosham before heading across open country to Fishbourne and then into Chichester (@fig-chi-map). I'll probably do this walk again in Spring when the days are longer and visit the [Roman Palace at Fishbourne](https://sussexpast.co.uk/our-historic-sites/fishbourne-roman-palace-gardens/) which is en route. The walk is about 18.5 km (11.5 miles) and entirely flat, and although it was quite muddy I managed without my sticks.
+
+I left home just after 0730 for the 0820 train from Southampton Central, thinking I'd get ahead of the crowds but the train was packed with groups of people off to Brighton for hen parties discussing their dresses or families off to London. I arrived at Southbourne and started my walk at 0907 just after high tide (@fig-chi-01). I wasn't in the mood for a church (@fig-chi-02), so I headed straight to the shoreline (@fig-chi-03, @fig-chi-04). This was one of the busier walks in terms of people, lots of dog walkers out in the morning. Everyone was very friendly, but this wasn't like last week where I saw 3 or 4 people during the whole walk.
+
+I could tell it was Winter as my favourite geese - who doesn't have a favourite goose? - the [Brent Goose](https://www.rspb.org.uk/birds-and-wildlife/brent-goose) has arrived from Siberia. When there were no people I could stand and listen to their [plaintive call](https://xeno-canto.org/37495) across the water (@fig-chi-06). I'd brought my binoculars and I saw a lot of different birds during the walk (@fig-chi-birds), but the raptors were all sat in the trees. Of these I only saw [Common Buzzards](https://www.rspb.org.uk/birds-and-wildlife/buzzard) and a [Kestrel](https://www.rspb.org.uk/birds-and-wildlife/kestrel). The most unusual for me was [Yellowhammers](https://www.rspb.org.uk/birds-and-wildlife/yellowhammer), but I also saw [Redshank](https://www.rspb.org.uk/birds-and-wildlife/redshank), [Oystercatchers](https://www.rspb.org.uk/birds-and-wildlife/oystercatcher), [Curlews](https://www.rspb.org.uk/birds-and-wildlife/curlew), [Widgeon](https://www.rspb.org.uk/birds-and-wildlife/wigeon), [Godwits](https://www.rspb.org.uk/birds-and-wildlife/black-tailed-godwit), [Sandpipers](https://www.rspb.org.uk/birds-and-wildlife/common-sandpiper) and [Egrets](https://www.rspb.org.uk/birds-and-wildlife/little-egret) as well as all the little usual suspects: great tits, blue tits, robins and goldfinches. And I saw a Heron on a House (@fig-chi-24).
+
+The church at Chidham was shut (@fig-chi-14), so I carried on to Bosham. As the guide said, after Chidham one arrives at the Bosham channel with the village a few hundred metres across the water (@fig-chi-17), only to discover that it takes about an hour to walk the shoreline to get there. This included walking through some fields where the farmers were growing vegetables including kale (@fig-chi-18), which always reminds me of my Mum as she loved kale for some reason and I'd cook it for her most weeks from 2018 to 2023. There were also cabbages (@fig-chi-19), squashes and leeks.
+
+As I was nearing Bosham village I met [Lorraine Chase](https://en.wikipedia.org/wiki/Lorraine_Chase) out for a walk too. Another care home memory, watching her in Emmerdale on ITV3. After 3 hours walking I was pleased to see Bosham had several coffee shops, I went to [Pop-in](https://millstreamhotel.com/cafes/) and bought a very good flat white and bit of Victoria Sponge Cake. Can recommend. After I'd drunk my coffee I visited the church, which as they are proud to declare, features in the Bayeux Tapestry (@fig-chi-26, @fig-chi-27).
+
+It was low tide by the time I reached Bosham, so people were walking across the harbour mudflats rather than around it. I sat and ate my lunch by some very posh houses and watched (@fig-chi-30).
+
+Then it was another couple of hours walking cross country to join the Fishbourne Channel (@fig-chi-33) where one first gets sight of Chichester Cathedral (@fig-chi-31, @fig-chi-34). I've probably mentioned this before, but walking reminds me how cathedrals when they were originally built must have been the biggest human made structures in the landscape. The last 2.5 km into Chichester to the station is along the road and pretty boring (@fig-chi-38), but there's not a lot of choice.
+
+Including lunch, bird watching and looking around Bosham, the walk took around 5 hours and I finished it at 1410 having walked 21.8 km. After a slightly delayed journey home I got back just as it was getting dark at 1605.
+
+[OS Maps Southbourne to Chichester](https://explore.osmaps.com/route/34750777/southbourne-to-chichester-walk-swcwalk137?lat=50.83556&lon=-0.87769&zoom=11.7005&style=TopoAuto&type=2d)
+
+[Download the GPX file](gpx/SouthbournetoChichester.gpx){download="SouthbournetoChichester.gpx"}
+
+![Map of route from Southbourne to Chichester.](img/southbourne-to-chichester-route.webp){#fig-chi-map fig-alt="Ordnance Survey map of the route around Chichester Harbour. It starts at Southbourne station, heads south to Prinsted and follows the shore east past Chidham Point, loops north through Chidham and around the head of the Bosham Channel, then down to Bosham and east across the fields to Fishbourne, finishing at Chichester station."}
+
+::: {#fig-chi-birds layout-ncol="4"}
+![Common Buzzard](img/birds/buzzard.webp){fig-alt="A Common Buzzard, a large brown hawk with a pale streaked chest, perched on a mossy post."}
+
+![Kestrel](img/birds/kestrel.webp){fig-alt="A male Kestrel with a grey head and spotted chestnut back, perched on a wire."}
+
+![Yellowhammer](img/birds/yellowhammer.webp){fig-alt="A male Yellowhammer, a small bird with a bright yellow head and streaked brown back, perched on a mound of earth."}
+
+![Brent Goose](img/birds/brent-goose.webp){fig-alt="A dark-bellied Brent Goose, a small goose with a black head and neck and a white neck patch, flapping its wings in shallow water."}
+
+![Redshank](img/birds/redshank.webp){fig-alt="A Redshank, a grey-brown speckled wader with bright orange-red legs and bill base, walking on grass."}
+
+![Oystercatcher](img/birds/oystercatcher.webp){fig-alt="An Oystercatcher, a black and white wader with a long orange bill and pink legs, walking at the water's edge."}
+
+![Curlew](img/birds/curlew.webp){fig-alt="A Curlew, a large streaky brown wader with a long down-curved bill, standing in grass."}
+
+![Widgeon](img/birds/wigeon.webp){fig-alt="A male Wigeon, a duck with a chestnut head, cream forehead and grey body, swimming."}
+
+![Black-tailed Godwit](img/birds/black-tailed-godwit.webp){fig-alt="A Black-tailed Godwit in breeding plumage, a tall wader with an orange neck and long straight bill, standing on a post."}
+
+![Common Sandpiper](img/birds/common-sandpiper.webp){fig-alt="A Common Sandpiper, a small brown and white wader, standing on a wooden post."}
+
+![Little Egret](img/birds/little-egret.webp){fig-alt="A Little Egret, a white heron with a black bill, black legs and yellow feet, perched on a branch."}
+
+Some of the birds I saw. Photos from Wikimedia Commons, cropped. Not my photos of course.
+:::
+
+::: small
+Image credits: [Buzzard](https://commons.wikimedia.org/wiki/File:Common_Buzzard_by_caroline_legg_(cropped).jpg) by caroline legg, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0); [Kestrel](https://commons.wikimedia.org/wiki/File:Common_kestrel_falco_tinnunculus.jpg), [Yellowhammer](https://commons.wikimedia.org/wiki/File:Goldammer_Emberiza_citrinella.jpg), [Oystercatcher](https://commons.wikimedia.org/wiki/File:Haematopus_ostralegus_He.jpg), [Curlew](https://commons.wikimedia.org/wiki/File:Eurasian_Curlew.jpg) and [Black-tailed Godwit](https://commons.wikimedia.org/wiki/File:Black-tailed_Godwit_Uferschnepfe.jpg) by Andreas Trepte, [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5); [Brent Goose](https://commons.wikimedia.org/wiki/File:Brent_goose.jpg) by Hobbyfotowiki, [CC0](https://creativecommons.org/publicdomain/zero/1.0/); [Redshank](https://commons.wikimedia.org/wiki/File:Common_redshank_(Tringa_totanus)_breeding_Marken.jpg) by Charles J. Sharp, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0); [Wigeon](https://commons.wikimedia.org/wiki/File:Eurasian_wigeon_in_Sakai,_Osaka,_February_2016.jpg) by Laitche, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0); [Common Sandpiper](https://commons.wikimedia.org/wiki/File:Actitis_hypoleucos_-_Laem_Pak_Bia.jpg) by JJ Harrison, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0); [Little Egret](https://commons.wikimedia.org/wiki/File:Little_egret_(Egretta_garzetta)_Photograph_by_Shantanu_Kuveskar.jpg) by Shantanu Kuveskar, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+:::
+
+![Southbourne station and level crossing.](img/PXL_20261205_090857727.webp){#fig-chi-01 fig-alt="A road leading to a level crossing with its red and white barriers raised, a green lamp post on a grass verge in the foreground, a large conifer on the right and the red Southbourne station sign beside the footpath, under a grey sky."}
+
+![St John's Church, Southbourne. I didn't visit this time as I wanted to get walking.](img/PXL_20261205_091304036.webp){#fig-chi-02 fig-alt="A stone Victorian church with a tall spired tower seen across a mini roundabout with cars waiting, framed by the spreading branches of a large cedar tree on the left, under a grey sky."}
+
+![Across the fields towards the harbour.](img/PXL_20261205_091834387.webp){#fig-chi-03 fig-alt="A narrow dirt path curving along the edge of a large green field towards a line of rounded trees on the horizon, with a bare tree overhanging on the right and a sky of streaky grey and white cloud."}
+
+![The first view of Chichester Harbour.](img/PXL_20261205_093801413.webp){#fig-chi-04 fig-alt="A wide, calm expanse of grey water with sunlight reflecting in silver streaks, a low line of land on the horizon with a few moored yachts, under a sky full of rippled grey and white cloud."}
+
+![Sunbeams breaking through over the water.](img/PXL_20261205_093924705.webp){#fig-chi-05 fig-alt="Rays of sunlight breaking through a gap in thick grey cloud and shining down onto calm, silvery harbour water, with a rocky sea defence along the bottom left and a low distant shoreline."}
+
+![The shingle shore of the harbour. You can just see one of the flocks of Brent Geese on the water. I stood and listened for a while.](img/PXL_20261205_094514744.webp){#fig-chi-06 fig-alt="A curving shingle beach with lines of seaweed and boulders in the foreground, calm water reflecting a bright patch of sky with a scattering of distant geese on it, and a low wooded shoreline across the harbour under broken grey and white cloud."}
+
+![Teasels by the path. My Mum kept dried teasels in the house and had loads in the garden in Totnes, so I always think of her when I see them.](img/PXL_20261205_094545303.webp){#fig-chi-07 fig-alt="Close-up of dried brown teasel heads on tall branching stems, with a blurred background of golden reeds, a field, farm buildings and a yellow tree under a grey sky."}
+
+![Calm water and reflections in the harbour.](img/PXL_20261205_094848058.webp){#fig-chi-08 fig-alt="A still harbour with clouds reflected in the water, narrow strips of mud and weed just breaking the surface, a piece of driftwood lying on the shingle in the foreground and a low line of land on the horizon."}
+
+![Big skies over the harbour.](img/PXL_20261205_094853166.webp){#fig-chi-09 fig-alt="A sky filled with layers of grey and white cloud lit from behind, over a thin strip of distant shoreline and calm water reflecting the cloud, with a spit of shingle reaching in from the right."}
+
+![A wide field of young crops on the Chidham peninsula.](img/PXL_20261205_095932139.webp){#fig-chi-10 fig-alt="A huge flat field of young green crops with tractor tracks running across it, a line of trees and houses on the horizon with the South Downs faint beyond, under a soft grey and white sky."}
+
+![A footbridge over a ditch looking back to where I'd come from.](img/PXL_20261205_100408643.webp){#fig-chi-11 fig-alt="A muddy path leading to a short wooden plank footbridge with a handrail across a grassy ditch, with a large green field beyond, a bare hawthorn on the left and a glimpse of the harbour on the horizon."}
+
+![A path between tall hedges.](img/PXL_20261205_100924560.webp){#fig-chi-12 fig-alt="A narrow leaf-strewn footpath running between a tall hedge and a row of tall bare poplars on the left and a cut hedge on the right, under a pale grey sky."}
+
+![Along the field edge.](img/PXL_20261205_101332707.webp){#fig-chi-13 fig-alt="A worn dirt path with fallen yellow leaves running between a field of feathery green carrot tops and a grassy margin, beside a hedge with a large bare tree, towards houses and trees in the distance under a grey sky."}
+
+![St Mary's Church, Chidham. It was locked so I couldn't go inside. Lots of the buildings in this area use flint.](img/PXL_20261205_101952805.webp){#fig-chi-14 fig-alt="A small stone church with a bellcote at one end and a white timber porch, surrounded by old headstones on a green lawn, with dark yew trees on the left, a clipped hedge and lane in the foreground and a blue and white sky."}
+
+![Bosham church spire in the distance.](img/PXL_20261205_104218351.webp){#fig-chi-15 fig-alt="A faint path curving through grass scattered with fallen oak leaves beside a bare tree, leading along the edge of a ploughed field towards a distant village with a small church spire on the horizon, under a grey sky."}
+
+![Another big field, with the South Downs on the horizon.](img/PXL_20261205_104603162.webp){#fig-chi-16 fig-alt="A vast flat brown field with rows of tiny green shoots and pale tractor tracks crossing it, a line of trees and hedges far away and the low blue outline of hills beyond, under a heavy grey sky."}
+
+![Bosham across the Bosham Channel. It looks close, but is an hour's walk away.](img/PXL_20261205_105417667.webp){#fig-chi-17 fig-alt="Rough grass and saltmarsh in the foreground giving way to a channel of calm water with small boats moored, and the village of Bosham with its church spire among trees on the far side, under a pale grey sky."}
+
+![Rows of green and purple kale. I cooked this for my Mum most weeks from 2018 to 2023.](img/PXL_20261205_110959663.webp){#fig-chi-18 fig-alt="Rows of curly kale in a field, bright green on the left and deep purple with pink stems on the right, separated by a strip of bare soil and weeds."}
+
+![Savoy cabbages.](img/PXL_20261205_111908537.webp){#fig-chi-19 fig-alt="Close-up of large savoy cabbages in a field, with crinkled blue-green outer leaves spread out around pale green hearts, beaded with water drops, on sandy soil."}
+
+![Looking across the head of the Bosham Channel.](img/PXL_20261205_112121984.webp){#fig-chi-20 fig-alt="Golden saltmarsh grass in the foreground leading to green mudflats laced with small channels of water, and still water reflecting a line of poplars and a white church on the far shore, under a flat grey sky."}
+
+![A stream running out into the channel.](img/PXL_20261205_112845291.webp){#fig-chi-21 fig-alt="A shallow stream with scattered stones running straight out between grassy banks and saltmarsh towards the open water of the channel, with a line of wooden posts and a distant shoreline under a grey sky."}
+
+![Low tide on the Bosham Channel. Just before I met Lorraine Chase.](img/PXL_20261205_114841517.webp){#fig-chi-22 fig-alt="A muddy shore with stones and green weed in the foreground, patches of golden saltmarsh, and calm grey water beyond with a low tree-lined shore on the far side under a pale grey sky."}
+
+![The shingle shore below the sea wall.](img/PXL_20261205_115148497.webp){#fig-chi-23 fig-alt="A low view along a shore of colourful pebbles and green seaweed beside a rock sea wall on the left, with the channel and moored yachts in the distance under an overcast sky."}
+
+![A Heron on a House by the shore path.](img/PXL_20261205_115450059.webp){#fig-chi-24 fig-alt="A grey heron standing on the roof ridge between the two chimneys of a red-brick house, seen across a clipped hedge and a large lawn with old fruit trees, with tall dark conifers on the left and bare trees on the right under a grey sky."}
+
+![Moored boats on the Bosham Channel.](img/PXL_20261205_115510050.webp){#fig-chi-25 fig-alt="A grassy bank and a wide shingle and mud foreshore with patches of saltmarsh, leading to calm water with several small yachts moored and a wooded shoreline with houses beyond, under a grey sky."}
+
+![Holy Trinity Church, Bosham.](img/PXL_20261205_121044179.webp){#fig-chi-26 fig-alt="An old stone church with a tower topped by a tall shingled spire and a weathervane, a red-brick porch and traceried windows, with weathered leaning headstones on the grass and a paved path on the left."}
+
+![An embroidered panel in Holy Trinity, in the style of the Bayeux Tapestry, showing Harold and his men riding to Bosham church.](img/PXL_20261205_121247465.webp){#fig-chi-27 fig-alt="A framed embroidery in the style of the Bayeux Tapestry on a rough stone wall, showing a rider with a hawk and hunting dogs, two men approaching an arched church, and the Latin words Milites equitant ad Bosham ecclesia, with a small explanatory plaque beneath."}
+
+![The chancel arch in Holy Trinity. You can see the flint again in the walls.](img/PXL_20261205_121335415.webp){#fig-chi-28 fig-alt="A tall round stone arch framing the chancel, with a dark timber roof, organ pipes on the left, carved wooden choir stalls, steps up to an altar with a purple frontal and a cross, and a five-light window at the far end."}
+
+![Looking back down the nave.](img/PXL_20261205_121400548.webp){#fig-chi-29 fig-alt="A view through a round stone arch down a nave with wooden pews either side of a central aisle, arcades of pointed arches, a timber roof with small lights along the beams, and a wooden door at the far end beneath a small blue window."}
+
+![Bosham at low tide. This is where I sat and ate my lunch in front of a very posh house and watched people walk across the harbour.](img/PXL_20261205_122607162.webp){#fig-chi-30 fig-alt="A path and low red-brick wall in the foreground overlooking wide green mudflats and patches of saltmarsh at low tide, with the houses and church spire of Bosham on the right and a grey sky."}
+
+![My first sight of Chichester Cathedral spire just visible beyond the poplars on the route between Bosham and the Fishbourne Channel.](img/PXL_20261205_130149200.webp){#fig-chi-31 fig-alt="A large field of young green crops under a big pale sky, with a line of tall bare poplars on the horizon and the faint spire of Chichester Cathedral visible between them."}
+
+![A tree-lined path across the fields. Almost all the leaves are gone now.](img/PXL_20261205_130520190.webp){#fig-chi-32 fig-alt="A narrow dirt path running beneath a line of large bare trees with spreading branches, between green fields and a fence, under a grey sky."}
+
+![Saltmarsh at the head of Chichester Harbour near Fishbourne.](img/PXL_20261205_131918316.webp){#fig-chi-33 fig-alt="A broad expanse of golden saltmarsh with a winding creek of water through green mud, mudflats beyond and a line of bare trees and distant cranes on the horizon under a flat grey sky."}
+
+![Chichester Cathedral spire across the Fishbourne Channel.](img/PXL_20261205_131931164.webp){#fig-chi-34 fig-alt="Tufts of golden saltmarsh grass and muddy pools in the foreground, more marsh and mudflats beyond, and a distant tree line with a church spire and cranes on the horizon under a grey sky."}
+
+![Creeks through the marsh.](img/PXL_20261205_132233371.webp){#fig-chi-35 fig-alt="Saltmarsh with clumps of golden grass and bright green patches threaded by many small water-filled channels, stretching out to a tree line with cranes under a pale grey sky."}
+
+![A channel through the reed beds.](img/PXL_20261205_132832797.webp){#fig-chi-36 fig-alt="A narrow dark channel of water running straight away between tall golden reed beds on both sides, with trees and cranes on the horizon under a grey sky."}
+
+![A weeping willow over a pond in Fishbourne. A last bit of tree colour for the year.](img/PXL_20261205_133025123.webp){#fig-chi-37 fig-alt="A large weeping willow with trailing golden-yellow branches on the far bank of a still pond, reflected in the dark water covered with fallen leaves, with houses on either side under a grey sky."}
+
+![Chichester Cathedral spire rising above the old flint walls.](img/PXL_20261205_140211532.webp){#fig-chi-38 fig-alt="A road and zebra crossing with black and white posts and yellow beacons in the foreground, a long flint wall behind a wooden fence and grass, and the stone spire of Chichester Cathedral rising above the trees under a grey sky."}
+
+------------------------------------------------------------------------
+
+[← Previous: Mottisfont to West Dean](../06-mottisfont-to-dean/index.qmd) · [All walks](../index.qmd)
