@@ -8,7 +8,7 @@ date: 2026-12-06
 categories: [TIL]
 citation:
   url: https://ab604.uk/blog/2026-12-06-rail-times/
-draft: true
+draft: false
 image: img/sou-gb-map.png
 image-alt: "Map of Great Britain with every railway station shown as a dot, coloured from yellow near Southampton through green across England to dark purple in the far north of Scotland, showing rail journey times from Southampton Central."
 resources:

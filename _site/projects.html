@@ -95,11 +95,12 @@ ul.task-list li input[type="checkbox"] {
 
 <meta property="og:title" content="Projects – ab604.uk">
 <meta property="og:description" content="Things I’ve made and done">
-<meta property="og:image" content="https://ab604.uk/images/fluent-emoji-high-contrast--man.png">
+<meta property="og:image" content="https://ab604.uk/images/rail-times-sou-gb-map.png">
 <meta property="og:site_name" content="ab604.uk">
 <meta property="og:locale" content="en_GB">
-<meta property="og:image:height" content="1024">
-<meta property="og:image:width" content="1024">
+<meta property="og:image:alt" content="Map of Great Britain with railway stations coloured by rail journey time from Southampton Central.">
+<meta property="og:image:height" content="1000">
+<meta property="og:image:width" content="1000">
 </head>
 
 <body class="floating nav-fixed quarto-dark"><script id="quarto-html-before-body" type="application/javascript">
@@ -311,7 +312,8 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#raspberry-pi-based-music-streamer" id="toc-raspberry-pi-based-music-streamer" class="nav-link active" data-scroll-target="#raspberry-pi-based-music-streamer">Raspberry Pi based music streamer</a></li>
+  <li><a href="#sec-rail-journey-times" id="toc-sec-rail-journey-times" class="nav-link active" data-scroll-target="#sec-rail-journey-times">Rail journey times from Southampton</a></li>
+  <li><a href="#raspberry-pi-based-music-streamer" id="toc-raspberry-pi-based-music-streamer" class="nav-link" data-scroll-target="#raspberry-pi-based-music-streamer">Raspberry Pi based music streamer</a></li>
   <li><a href="#sec-work-in-progress-bot" id="toc-sec-work-in-progress-bot" class="nav-link" data-scroll-target="#sec-work-in-progress-bot">Work in progress bot</a></li>
   <li><a href="#sec-our-world-in-data-bot" id="toc-sec-our-world-in-data-bot" class="nav-link" data-scroll-target="#sec-our-world-in-data-bot">Our World in Data bot</a></li>
   <li><a href="#sec-moving-from-hugo-academic-to-a-quarto-website" id="toc-sec-moving-from-hugo-academic-to-a-quarto-website" class="nav-link" data-scroll-target="#sec-moving-from-hugo-academic-to-a-quarto-website">Moving from Hugo Academic to a Quarto website</a></li>
@@ -357,7 +359,7 @@ ul.task-list li input[type="checkbox"] {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">Last Updated on 2025-04-17</p>
+      <p class="date">Last Updated on 2026-12-06</p>
     </div>
   </div>
   
@@ -369,6 +371,12 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<section id="sec-rail-journey-times" class="level2">
+<h2 class="anchored" data-anchor-id="sec-rail-journey-times">Rail journey times from Southampton</h2>
+<p><img src="images/rail-times-sou-gb-map.png" class="img-fluid" alt="Map of Great Britain with railway stations coloured by rail journey time from Southampton Central." width="100"></p>
+<p>Interactive maps of how long it takes to reach every mainland GB railway station from Southampton Central, worked out from the national rail timetable and checked against the National Rail journey planner. There’s an all-Britain map in hourly bands and a two-hour map in 15-minute bands. You can show or hide time bands, and switch between door-to-door time and train journey time.</p>
+<p>The maps and how they were made are on <a href="https://ab604.uk/blog/2026-12-06-rail-times/">my blog</a>.</p>
+</section>
 <section id="raspberry-pi-based-music-streamer" class="level2">
 <h2 class="anchored" data-anchor-id="raspberry-pi-based-music-streamer">Raspberry Pi based music streamer</h2>
 <p>I documented replacing my old Sonos Connect in my Hi-Fi set-up with a Raspberry Pi running Mopidy Music Server and an external DAC on <a href="https://ab604.uk/blog/2025-04-17-mopidy/">my blog</a></p>
@@ -387,7 +395,7 @@ ul.task-list li input[type="checkbox"] {
 <p>A <strong>retired</strong> Bluesky bot. Our World in Data is now on Bluesky so I took this down.</p>
 <p>The bot that posted a screen shot of the Our World in Data (OWID) Daily Data Insight to Bluesky.</p>
 <p>It’s built upon Simon Willison’s GitHub <a href="https://github.com/simonw/shot-scraper-template">shot-scraper template</a> repository that takes an automated screenshot of a OWID Daily Data Insight web page using <a href="https://github.com/simonw/shot-scraper">shot-scraper</a>. I then wrote a short R script to get alt-text and links and create the post for Bluesky.</p>
-<p>The bot runs using Github Actions <code>yml</code> as a <code>cron</code> job similar to my literature bot (<a href="#sec-bluesky-literature-bot" class="quarto-xref">Section&nbsp;5</a>).</p>
+<p>The bot runs using Github Actions <code>yml</code> as a <code>cron</code> job similar to my literature bot (<a href="#sec-bluesky-literature-bot" class="quarto-xref">Section&nbsp;6</a>).</p>
 <p>My Github repo is here: <a href="https://github.com/ab604/owid-dd-bot" class="uri">https://github.com/ab604/owid-dd-bot</a></p>
 </section>
 <section id="sec-moving-from-hugo-academic-to-a-quarto-website" class="level2">
