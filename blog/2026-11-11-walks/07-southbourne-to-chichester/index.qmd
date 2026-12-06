@@ -120,7 +120,7 @@ Image credits: [Buzzard](https://commons.wikimedia.org/wiki/File:Common_Buzzard_
 
 ![A Heron on a House by the shore path.](img/PXL_20261205_115450059.webp){#fig-chi-24 fig-alt="A grey heron standing on the roof ridge between the two chimneys of a red-brick house, seen across a clipped hedge and a large lawn with old fruit trees, with tall dark conifers on the left and bare trees on the right under a grey sky."}
 
-![Moored boats on the Bosham Channel.](img/PXL_20261205_115510050.webp){#fig-chi-25 fig-alt="A grassy bank and a wide shingle and mud foreshore with patches of saltmarsh, leading to calm water with several small yachts moored and a wooded shoreline with houses beyond, under a grey sky."}
+![Moored boats on the Bosham Channel. Looking back to where I'd stood an hour earlier before traversing the shoreline.](img/PXL_20261205_115510050.webp){#fig-chi-25 fig-alt="A grassy bank and a wide shingle and mud foreshore with patches of saltmarsh, leading to calm water with several small yachts moored and a wooded shoreline with houses beyond, under a grey sky."}
 
 ![Holy Trinity Church, Bosham.](img/PXL_20261205_121044179.webp){#fig-chi-26 fig-alt="An old stone church with a tower topped by a tall shingled spire and a weathervane, a red-brick porch and traceried windows, with weathered leaning headstones on the grass and a paved path on the left."}
 
