@@ -1,0 +1,64 @@
+---
+title: "How far can you get by train from Southampton?"
+description: "Interactive maps of rail journey times from Southampton Central to every mainland GB station, from the real timetable"
+author:
+  - name: Alistair Bailey
+    url: https://ab604.uk
+date: 2026-12-06
+categories: [TIL]
+citation:
+  url: https://ab604.uk/blog/2026-12-06-rail-times/
+draft: true
+image: img/sou-gb-map.png
+image-alt: "Map of Great Britain with every railway station shown as a dot, coloured from yellow near Southampton through green across England to dark purple in the far north of Scotland, showing rail journey times from Southampton Central."
+resources:
+  - sou_gb_map.html
+  - sou_2h_map.html
+  - stations_gb.csv
+  - stations_2h.csv
+---
+
+<!-- DRAFT: rewrite the text in your own words. Maps and CSVs are copied
+from ~/Documents/rail-journey-planner/output by hand; see the end of the
+rail-journey-planner README for the update steps. -->
+
+Journey times by rail from Southampton Central to every station on mainland Great Britain, worked out from the national rail timetable for a normal weekday (Wednesday 16 December 2026).
+
+## Every mainland station
+
+```{=html}
+<iframe src="sou_gb_map.html"
+        title="Map of rail journey times from Southampton Central to every mainland GB station"
+        style="width:100%; height:80vh; min-height:420px; border:0;"
+        loading="lazy"></iframe>
+```
+
+[Open the map full screen](sou_gb_map.html){target="_blank"} · [Download the data (CSV)](stations_gb.csv)
+
+## Within two hours
+
+```{=html}
+<iframe src="sou_2h_map.html"
+        title="Map of railway stations within two hours of Southampton Central"
+        style="width:100%; height:70vh; min-height:400px; border:0;"
+        loading="lazy"></iframe>
+```
+
+[Open the map full screen](sou_2h_map.html){target="_blank"} · [Download the data (CSV)](stations_2h.csv)
+
+## How to read the maps
+
+Each station's colour is a median for someone ready to leave Southampton at any minute between 09:00 and 10:59. The legend switches between two measures:
+
+- **Door to door** includes the wait for the next train. Millbrook is a 3-minute ride, but with roughly one train an hour the typical door-to-door time is about half an hour.
+- **Train journey time** is first departure to arrival, as the National Rail journey planner shows it.
+
+Tick or untick the time bands in the legend to show or hide stations, and click a station for its spread of times, number of changes and an example journey.
+
+## How it was made
+
+- Timetable: the Rail Delivery Group national timetable (December 2026), via [Planar Network's GTFS conversion](https://github.com/planarnetwork/gb-transit).
+- Routing: a connection-scan search, run once for each departure minute. It uses each station's minimum connection time and the London Tube and walk links between stations.
+- Checked against the National Rail journey planner for 20 destinations, from Bournemouth to Thurso. Every arrival time matched to the minute.
+- It's the planned timetable, not real running. Rail replacement buses and ferries are excluded, so the Isle of Wight isn't included.
+- Basemap: Esri Light Gray Canvas, drawn with [MapLibre GL JS](https://maplibre.org/).

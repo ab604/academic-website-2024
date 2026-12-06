@@ -5,6 +5,14 @@ toc: true
 toc-location: left
 ---
 
+## Rail journey times from Southampton {#sec-rail-journey-times}
+
+![](images/rail-times-sou-gb-map.png){width="100" fig-alt="Map of Great Britain with railway stations coloured by rail journey time from Southampton Central."}
+
+Interactive maps of how long it takes to reach every mainland GB railway station from Southampton Central, worked out from the national rail timetable and checked against the National Rail journey planner. There's an all-Britain map in hourly bands and a two-hour map in 15-minute bands. You can show or hide time bands, and switch between door-to-door time and train journey time.
+
+The maps and how they were made are on [my blog](https://ab604.uk/blog/2026-12-06-rail-times/).
+
 ## Raspberry Pi based music streamer
 
 I documented replacing my old Sonos Connect in my Hi-Fi set-up with a Raspberry Pi running Mopidy Music Server and an external DAC on [my blog](https://ab604.uk/blog/2025-04-17-mopidy/)
