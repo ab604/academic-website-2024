@@ -1,0 +1,111 @@
+---
+title: "Templecombe to Sherborne"
+description: "*Part of my [Autumn and Winter Walks 2026/27](../index.qmd).*"
+author:
+  - name: Alistair Bailey
+    url: https://ab604.uk
+date: 2026-12-12
+categories: [walks]
+citation:
+  url: https://ab604.uk/blog/2026-11-11-walks/08-templecombe-to-sherborne/
+draft: false
+toc: true
+image: img/templecombe-to-sherborne-route.webp
+image-alt: "Ordnance Survey map of the route from Templecombe to Sherborne. It starts at Templecombe station, heads north through Horsington to Cheriton, then turns west past Kinthroop to Charlton Horethorne, follows the Monarch's Way south-west past Corton Denham and Sandford Orcas, and runs south over Ambrose Hill down into Sherborne, finishing at Sherborne station."
+resources:
+  - "gpx/*.gpx"
+---
+
+**Saturday 12^th^ December 2026**
+
+I was considering not walking this weekend, but my sleep is so poor I'd been awake on and off since 0400, so I decided I may as well get up and go out as soon as it was starting to get light at 0730. My first intention was to get the train to Bognor Regis and walk a loop out to Pagham Harbour to look at the birds again, but of course there was a signalling fault that had stopped the trains. Instead I decided to catch a train towards Cardiff in the opposite direction to [Templecombe](https://en.wikipedia.org/wiki/Templecombe) in Somerset and walk over the county border to [Sherborne](https://en.wikipedia.org/wiki/Sherborne) in Dorset. My hopes of a nice quiet start to the day were thwarted by the discovery that Southampton were playing Cardiff away and so my first train was packed with football fans necking beer at 8am. I changed at Salisbury and my second train was much more peaceful.
+
+Templecombe is about 90 minutes from Southampton on the way to Exeter. On the days I wasn't driving to Devon or travelling via Westbury, I've been through stations on this route many times, but never visited any of the places. Templecombe is an interesting little station and I forgot to go and take a proper look and photo of the statue one can see from the train. It's actually a sundial called [Tempus Fugit](https://www.siobancoppinger.co.uk/works/bronze/tempus-fugit) and supposed to be a railway man who is ripping up the timetable. The pages from the timetable form the dial of the clock at his feet.
+
+The route goes north from Templecombe through [Horsington](https://en.wikipedia.org/wiki/Horsington) and then west via [Charlton Horethorne](https://en.wikipedia.org/wiki/Charlton_Horethorne), following the [Monarch's Way](https://en.wikipedia.org/wiki/Monarch%27s_Way) past Corton Denham and [Sandford Orcas](https://en.wikipedia.org/wiki/Sandford_Orcas), before heading south into Sherborne (@fig-she-map). I plotted about 17.5 km (10.9 miles), but I actually walked about 22.7 km (14.11 miles).
+
+I discovered that the route I'd plotted crossed quite a lot of farmland and there were several fields with livestock in. Sheep are fine, but I'm quite wary of cows, so I did divert a couple of times to avoid going through those fields (@fig-she-04). There are plenty of alternative footpaths fortunately.
+
+I started walking at about 0925. It was a murky day, and started off chilly with a bit of drizzle. It was quite muddy and I did need to use my sticks, although not all the time. There are several churches on this route. St Mary's at Templecombe was the first and it was locked (@fig-she-01) but I was able to look at the topiary in the graveyard (@fig-she-02). Shortly after leaving Templecombe there is St John's in Horsington (@fig-she-06, @fig-she-07, @fig-she-08). Then after about two and a half hours through the grey I stopped for coffee and a Bakewell tart at the village shop in Charlton Horethorne at midday. I then visited St Paul's with its newish lychgate (@fig-she-17, @fig-she-18, @fig-she-19) and took Cowpath Lane out of the village. It continued to be grey until it cleared for a few minutes as I reached Holway, where I detoured through the woods to avoid a field of cows (@fig-she-28). That took me up the hill to Sherborne golf course where the sun came out briefly and one is high enough to see Glastonbury Tor and all the way to Hinkley Point on the Bristol Channel. Then it's down the hill on the road and back up again one more time along the footpath before heading down into Sherborne. I stood and watched Kites and Buzzards circling the fields for a time.
+
+Sherborne is much bigger than I realised. I didn't really explore this time, but sat and ate my lunch by the Abbey (@fig-she-34) and listened to the carol service inside as the drizzle returned before catching the 1524 train home. I'd probably do this walk in reverse next time and spend a bit longer looking around the town with its castle, lots of coffee shops and bakeries etc. as well as the churches and abbey.
+
+The walk including breaks took 5 hours 22 minutes and I was back home at 1735.
+
+[OS Maps Templecombe to Sherborne](https://explore.osmaps.com/route/34774162/templecombe-to-sherborne?lat=50.98542&lon=-2.51984&zoom=11.6719&style=TopoAuto&type=2d)
+
+[Download the GPX file](gpx/TemplecombetoSherborne.gpx){download="TemplecombetoSherborne.gpx"}
+
+![Map of route from Templecombe to Sherborne.](img/templecombe-to-sherborne-route.webp){#fig-she-map fig-alt="Ordnance Survey map of the route from Templecombe to Sherborne. It starts at Templecombe station, heads north through Horsington to Cheriton, then turns west past Kinthroop to Charlton Horethorne, follows the Monarch's Way south-west past Corton Denham and Sandford Orcas, and runs south over Ambrose Hill down into Sherborne, finishing at Sherborne station."}
+
+![St Mary's Church, Templecombe. The first church of the day. It was locked.](img/PXL_20261212_092808345.webp){#fig-she-01 fig-alt="A small stone church with a squat battlemented tower topped by a little cupola, weathervane and clock, set on a rise of green lawn with a tarmac path leading up on the left and a bare young tree in the foreground on the right, under a pale blue sky."}
+
+![Clipped yews in the churchyard.](img/PXL_20261212_093013839.webp){#fig-she-02 fig-alt="A row of large clipped yew topiaries on a lawn, some shaped like tall rounded cones and one in the foreground like a flattened, lopsided spinning top, with bare trees behind under a grey sky."}
+
+![Across the fields out of Templecombe.](img/PXL_20261212_094225406.webp){#fig-she-03 fig-alt="A broad field of green grass sloping away to hedges and bare trees, with industrial buildings on the right and low hills on the horizon under a flat grey sky."}
+
+![Curious cattle safely behind a fence.](img/PXL_20261212_094409643.webp){#fig-she-04 fig-alt="Three brown and white cattle behind a wire mesh fence in a muddy paddock; one with its head down by the fence, one with short horns and a yellow ear tag looking straight at the camera, and a third behind them, with young staked trees and a field beyond."}
+
+![A rusty kissing gate and a fence line across the pasture.](img/PXL_20261212_094850434.webp){#fig-she-05 fig-alt="A curved rusty iron kissing gate in the foreground on the right, with a line of wooden posts and barbed wire running away across green pasture towards a clump of large bare trees and a house, under a white sky."}
+
+![St John the Baptist Church, Horsington.](img/PXL_20261212_100343988.webp){#fig-she-06 fig-alt="A church with a tall stone tower and a red brick nave seen through an ornate wrought iron arch holding a lantern, with a large yew tree, a notice board and a leaf-strewn path leading to the porch."}
+
+![The font and carved screen in St John the Baptist Church, Horsington. *From Death unto Life*.](img/PXL_20261212_095936315.webp){#fig-she-07 fig-alt="A stone font with a dark wooden cover stands before a pointed stone arch filled with an ornate carved and pierced wooden screen of vines and trees, bearing the words From Death and Unto Life, with bell ropes and a small stained glass window visible through it, on a patterned tiled floor."}
+
+![The chancel during Advent.](img/PXL_20261212_095952026.webp){#fig-she-08 fig-alt="A dim church interior looking down a chancel with a dark arched timber roof to a bright four-light stained glass window above an altar with a purple frontal and gold cross, with pews, a lectern draped in purple and an Advent wreath with candles in the foreground."}
+
+![A quiet lane between the hedges out of Horsington.](img/PXL_20261212_101048245.webp){#fig-she-09 fig-alt="A narrow wet lane running between tall rust-brown hedges with a telegraph pole on the left, curving away towards bare trees and ivy under a pale sky."}
+
+![Looking out under the oak branches at the end of Coldhills Lane.](img/PXL_20261212_103809341.webp){#fig-she-10 fig-alt="A wide flat field of young green crops with distant hedges and trees fading into mist, framed by bare oak branches reaching in from the top left and right under a pale grey sky."}
+
+![A path through ivy-covered trees.](img/PXL_20261212_110745719.webp){#fig-she-11 fig-alt="A muddy leaf-covered path running through a wood of tall ivy-clad trees arching overhead, with a fallen branch across the path and tufts of green grass on either side."}
+
+![Fungi at the foot of a tree. Honey Fungus I think.](img/PXL_20261212_110939533.webp){#fig-she-12 fig-alt="A cluster of pale cream mushrooms with flat, slightly scaly caps growing among brown fallen oak leaves at the base of a moss-covered tree trunk."}
+
+![The Monarch's Way across the field up to the top of the ridge.](img/PXL_20261212_111111547.webp){#fig-she-13 fig-alt="A wooden gatepost in the foreground with a yellow and white Monarch's Way waymarker showing a ship, an oak tree and a crown, and a faint path crossing a large green field rising to a line of trees in mist."}
+
+![I'm sure the views are great when you can see them.](img/PXL_20261212_111430951.webp){#fig-she-14 fig-alt="A green pasture with a wooden post and rail fence along its edge, a line of bare trees and ivy-covered bushes, and a patchwork of fields fading into thick mist beyond."}
+
+![A patchwork of fields. Looking towards Sherborne.](img/PXL_20261212_113127614.webp){#fig-she-15 fig-alt="A wide green field in the foreground looking out over a rolling patchwork of hedged fields, scattered trees, a small wood and a few houses, under a heavy grey sky with a pale strip of light on the horizon."}
+
+![Looking down at Charlton Horethorne where I stopped for coffee and a Bakewell tart at the village shop.](img/PXL_20261212_113222790.webp){#fig-she-16 fig-alt="A large green pasture sloping down to a hedge line and a village of stone houses among trees with a church tower in the middle, under a hazy blue-grey sky."}
+
+![St Paul's Church, Charlton Horethorne. A fine tower.](img/PXL_20261212_120252263.webp){#fig-she-17 fig-alt="A tall honey-coloured stone church tower with battlements, corner pinnacles and a small statue in a niche, seen across a churchyard of grass, fallen leaves and old headstones, framed by a dark yew on the left and a cedar on the right, with a path on the right."}
+
+![A weathered carved face in oak on the lychgate at St Paul's Church, Charlton Horethorne.](img/PXL_20261212_120703718.webp){#fig-she-18 fig-alt="Close-up of a weathered silver-grey oak carving of a woman's face wearing a hood or veil, with wide eyes and a calm expression, the grain of the wood running across her face."}
+
+![Another carving, a butterfly and bees among the leaves on the opposite side.](img/PXL_20261212_120709893.webp){#fig-she-19 fig-alt="Close-up of a weathered grey oak carving of a butterfly with spread wings resting on a cluster of leaves, with a bee and other insects among them."}
+
+![Inside St Paul's Church.](img/PXL_20261212_120413838.webp){#fig-she-20 fig-alt="A whitewashed church interior looking along an aisle between dark wooden pews and through a pointed stone arch to a chancel with a dark ribbed wooden ceiling, an altar with a purple frontal and a three-light stained glass window, with flags hanging on the left and a wooden eagle lectern on the right."}
+
+![Cowpath Lane out of Charlton Horethorne. More drizzle, but nothing too bad.](img/PXL_20261212_121749847.webp){#fig-she-21 fig-alt="A narrow concrete farm track running straight between high banks topped with trimmed hedges, towards a few bare trees on the skyline under a white sky."}
+
+![The sky starting to lift a bit.](img/PXL_20261212_123953554.webp){#fig-she-22 fig-alt="A large flat field of young green crops with a farm and clump of trees on the horizon, under a sky of soft grey cloud with patches of pale blue breaking through."}
+
+![A Somerset fingerpost. I was heading towards Holway.](img/PXL_20261212_130037075.webp){#fig-she-23 fig-alt="An old white cast iron fingerpost with a pyramid finial and Somerset cast into the post, pointing to Sigwells 1½ and Sherborne 3¾, Holway and Sandford Orcas 1, and Corton Denham and South Cadbury, standing on a grass verge by a lane with a dark weatherboarded house and stone wall behind."}
+
+![The first bit of blue sky for the day.](img/PXL_20261212_130637042.webp){#fig-she-24 fig-alt="A narrow wet lane curving between high dark hedges towards a row of tall poplars, under a big sky with a mass of white and grey cloud on the left and blue sky with dappled cloud on the right."}
+
+![Looking back towards Holway.](img/PXL_20261212_131343729.webp){#fig-she-25 fig-alt="A trodden path running across a green field towards a valley of hedged fields and a white house, with a ridge of green hills on the left and a steep bracken-covered slope topped with trees on the right, under white clouds and blue sky."}
+
+![Conifers on the hillside. This is one of the places I detoured to avoid a field of cows.](img/PXL_20261212_133241403.webp){#fig-she-26 fig-alt="Green fields rising to a dark conifer wood on a hill on the left and a smooth green hillside beyond, under a heavy grey sky with a few breaks of blue."}
+
+![A great oak by the path up out of Holway.](img/PXL_20261212_133301324.webp){#fig-she-27 fig-alt="A large spreading oak tree with bare branches standing in a field beside a wire fence and a grassy margin path, with a smaller tree still holding a few brown leaves to its right and rolling fields behind under a grey sky."}
+
+![Rolling countryside.](img/PXL_20261212_133707087.webp){#fig-she-28 fig-alt="Rolling green fields divided by low hedges with a few lone oak trees, sloping away to distant hills, and a wooded slope on the right, under a sky of grey cloud with blue showing on the left."}
+
+![A track through the conifers up Bowden Hill to Sherborne golf club. I could hear lots of birds including Dunnock, and I saw a Goldcrest.](img/PXL_20261212_133823940.webp){#fig-she-29 fig-alt="A grassy, leaf-strewn track running uphill between tall dark conifers, with a large bare ivy-covered tree arching over from the left."}
+
+![The five minutes of winter sun in the whole day. Near the golf club facing Sherborne. In the other direction I could glimpse Glastonbury Tor and Hinkley Point on the Bristol Channel.](img/PXL_20261212_135254020.webp){#fig-she-30 fig-alt="The sun shining through thin streaky cloud and aircraft trails over a green pasture with wooden post and rail fences, a hedge in the foreground and distant hills on the horizon."}
+
+![Mackerel sky through the branches. I was trying to take a picture of the Red Kites circling!](img/PXL_20261212_140734520.webp){#fig-she-31 fig-alt="Looking up at a sky of rippled white mackerel cloud and streaks of cirrus, framed by bare silhouetted branches at the top and bottom."}
+
+![First view of Sherborne down in the valley.](img/PXL_20261212_141539974.webp){#fig-she-32 fig-alt="A field edge with a stony golden track in the foreground and a green field beyond, looking down to the roofs of a town in the valley with wooded hills behind, a bare tree on the right and power lines across a grey sky."}
+
+![Sherborne Abbey.](img/PXL_20261212_144006526.webp){#fig-she-33 fig-alt="The long south side of Sherborne Abbey in golden Ham stone, with tall traceried windows, a pinnacled central tower and a clock in the gable, and a Norman arched porch on the left, seen across a lawn with a few people walking by."}
+
+![Sherborne Abbey from the west where I sat and ate my late lunch before catching the train home. I could hear the carol service that was happening inside. O Little Town of Bethlehem etc.](img/PXL_20261212_145301848.webp){#fig-she-34 fig-alt="Sherborne Abbey seen across a green lawn, with a great west window, the pinnacled central tower and a round-arched porch with ornate iron gates, golden stone buildings on the right and cars parked on the left."}
+
+------------------------------------------------------------------------
+
+[← Previous: Southbourne to Chichester](../07-southbourne-to-chichester/index.qmd) · [All walks](../index.qmd)
