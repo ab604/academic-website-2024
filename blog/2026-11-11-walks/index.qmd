@@ -53,7 +53,8 @@ Each walk has its own page with photos, a route map and the GPX file. Click a wa
       "#sec-walk-05": "05-yarmouth-to-freshwater/",
       "#sec-walk-06": "06-mottisfont-to-dean/",
       "#sec-walk-07": "07-southbourne-to-chichester/",
-      "#sec-walk-08": "08-templecombe-to-sherborne/"
+      "#sec-walk-08": "08-templecombe-to-sherborne/",
+      "#sec-walk-09": "09-bognor-regis-loop/"
     };
     var target = pages[window.location.hash];
     if (target) window.location.replace(target);
