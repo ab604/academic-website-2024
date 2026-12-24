@@ -40,7 +40,7 @@ Including lunch, bird watching and looking around Bosham, the walk took around 5
 
 [Download the GPX file](gpx/SouthbournetoChichester.gpx){download="SouthbournetoChichester.gpx"}
 
-![Map of route from Southbourne to Chichester.](img/southbourne-to-chichester-route.webp){#fig-chi-map fig-alt="Ordnance Survey map of the route around Chichester Harbour. It starts at Southbourne station, heads south to Prinsted and follows the shore east past Chidham Point, loops north through Chidham and around the head of the Bosham Channel, then down to Bosham and east across the fields to Fishbourne, finishing at Chichester station."}
+![Map of route from Southbourne to Chichester. Grey is the plotted route and orange is what I actually did.](img/southbourne-to-chichester-route.webp){#fig-chi-map fig-alt="Ordnance Survey map of the route around Chichester Harbour. It starts at Southbourne station, heads south to Prinsted and follows the shore east past Chidham Point, loops north through Chidham and around the head of the Bosham Channel, then down to Bosham and east across the fields to Fishbourne, finishing at Chichester station."}
 
 ::: {#fig-chi-birds layout-ncol="4"}
 ![Common Buzzard](img/birds/buzzard.webp){fig-alt="A Common Buzzard, a large brown hawk with a pale streaked chest, perched on a mossy post."}

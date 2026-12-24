@@ -36,7 +36,7 @@ The walk including breaks took 5 hours 22 minutes and I was back home at 1735.
 
 [Download the GPX file](gpx/TemplecombetoSherborne.gpx){download="TemplecombetoSherborne.gpx"}
 
-![Map of route from Templecombe to Sherborne.](img/templecombe-to-sherborne-route.webp){#fig-she-map fig-alt="Ordnance Survey map of the route from Templecombe to Sherborne. It starts at Templecombe station, heads north through Horsington to Cheriton, then turns west past Kinthroop to Charlton Horethorne, follows the Monarch's Way south-west past Corton Denham and Sandford Orcas, and runs south over Ambrose Hill down into Sherborne, finishing at Sherborne station."}
+![Map of route from Templecombe to Sherborne. Grey is the plotted route and orange is what I actually did.](img/templecombe-to-sherborne-route.webp){#fig-she-map fig-alt="Ordnance Survey map of the route from Templecombe to Sherborne. It starts at Templecombe station, heads north through Horsington to Cheriton, then turns west past Kinthroop to Charlton Horethorne, follows the Monarch's Way south-west past Corton Denham and Sandford Orcas, and runs south over Ambrose Hill down into Sherborne, finishing at Sherborne station."}
 
 ![Church of St Mary, Templecombe. The first church of the day. It was locked.](img/PXL_20261212_092808345.webp){#fig-she-01 fig-alt="A small stone church with a squat battlemented tower topped by a little cupola, weathervane and clock, set on a rise of green lawn with a tarmac path leading up on the left and a bare young tree in the foreground on the right, under a pale blue sky."}
 

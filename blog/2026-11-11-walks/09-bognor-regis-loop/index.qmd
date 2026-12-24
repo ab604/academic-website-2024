@@ -34,7 +34,7 @@ Pagham Harbour ends at a shingle spit (@fig-bog-18) and becomes Pagham and Aldwi
 
 [Download the GPX file](gpx/Bognor19kloop.gpx){download="Bognor19kloop.gpx"}
 
-![Map of the Bognor Regis loop.](img/bognor-regis-loop-route.webp){#fig-bog-map fig-alt="Ordnance Survey map of a loop walk from Bognor Regis. It starts at Bognor Regis station, heads north-west through North Bersted, then west past Copyhold Farm to South Mundham, south past Bramber Farm and Honer Farm to Pagham and the edge of Pagham Harbour, then east along the beach through Aldwick to Bognor Regis seafront by the pier, and back north to the station."}
+![Map of the Bognor Regis loop. Grey is the plotted route and orange is what I actually did.](img/bognor-regis-loop-route.webp){#fig-bog-map fig-alt="Ordnance Survey map of a loop walk from Bognor Regis. It starts at Bognor Regis station, heads north-west through North Bersted, then west past Copyhold Farm to South Mundham, south past Bramber Farm and Honer Farm to Pagham and the edge of Pagham Harbour, then east along the beach through Aldwick to Bognor Regis seafront by the pier, and back north to the station."}
 
 ![Bognor Regis station under a blue sky - the day star returns! Lots of schoolchildren off for a Christmas outing.](img/PXL_20261217_113645010.webp){#fig-bog-01 fig-alt="The red brick front of Bognor Regis Station with a white canopy bearing its name, hanging baskets and noticeboards, and a group of schoolchildren in coats and Santa hats filing in through the doors, with bare tree branches across a deep blue sky."}
 

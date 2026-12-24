@@ -38,7 +38,7 @@ OS Maps link: [OS Maps Stonehenge to Salisbury Cathedral](https://explore.osmaps
 
 [Download the GPX file](gpx/StonehengetoSalisburyCathedral.gpx){download="StonehengetoSalisburyCathedral.gpx"}
 
-![Map of the Stonehenge to Salisbury Cathedral route.](img/stonehenge-to-salisbury-cathedral-route.webp){#fig-sto-map fig-alt="Ordnance Survey map of a walk from Larkhill to Salisbury. It heads south past Stonehenge and across the A303, past Wilsford and Lake to the River Avon at Upper Woodford, then south along the east side of the valley to Old Sarum, west to the river again, and south-east into Salisbury to finish at the cathedral."}
+![Map of the Stonehenge to Salisbury Cathedral route. Grey is the plotted route and orange is what I actually did.](img/stonehenge-to-salisbury-cathedral-route.webp){#fig-sto-map fig-alt="Ordnance Survey map of a walk from Larkhill to Salisbury. It heads south past Stonehenge and across the A303, past Wilsford and Lake to the River Avon at Upper Woodford, then south along the east side of the valley to Old Sarum, west to the river again, and south-east into Salisbury to finish at the cathedral."}
 
 ![Grey skies over the fields at Larkhill and everywhere else.](img/PXL_20261224_114216186.webp){#fig-sto-01 fig-alt="A wide flat field of dark green winter crop behind a barbed wire fence, with belts of dark trees along the horizon under a heavy grey sky."}
 
