@@ -1,19 +1,5 @@
 [
   {
-    "listing": "/blog/2026-11-11-walks/index.html",
-    "items": [
-      "/blog/2026-11-11-walks/01-upwey-to-weymouth/index.html",
-      "/blog/2026-11-11-walks/02-east-meon-to-alresford/index.html",
-      "/blog/2026-11-11-walks/03-whitchurch-to-andover/index.html",
-      "/blog/2026-11-11-walks/04-reading-green-park-to-mortimer/index.html",
-      "/blog/2026-11-11-walks/05-yarmouth-to-freshwater/index.html",
-      "/blog/2026-11-11-walks/06-mottisfont-to-dean/index.html",
-      "/blog/2026-11-11-walks/07-southbourne-to-chichester/index.html",
-      "/blog/2026-11-11-walks/08-templecombe-to-sherborne/index.html",
-      "/blog/2026-11-11-walks/09-bognor-regis-loop/index.html"
-    ]
-  },
-  {
     "listing": "/blog.html",
     "items": [
       "/blog/2026-11-11-walks/index.html",
@@ -28,6 +14,21 @@
       "/blog/2025-01-23-TIL/index.html",
       "/blog/2025-01-05-TIL/index.html",
       "/blog/2024-12-11-TIL/index.html"
+    ]
+  },
+  {
+    "listing": "/blog/2026-11-11-walks/index.html",
+    "items": [
+      "/blog/2026-11-11-walks/01-upwey-to-weymouth/index.html",
+      "/blog/2026-11-11-walks/02-east-meon-to-alresford/index.html",
+      "/blog/2026-11-11-walks/03-whitchurch-to-andover/index.html",
+      "/blog/2026-11-11-walks/04-reading-green-park-to-mortimer/index.html",
+      "/blog/2026-11-11-walks/05-yarmouth-to-freshwater/index.html",
+      "/blog/2026-11-11-walks/06-mottisfont-to-dean/index.html",
+      "/blog/2026-11-11-walks/07-southbourne-to-chichester/index.html",
+      "/blog/2026-11-11-walks/08-templecombe-to-sherborne/index.html",
+      "/blog/2026-11-11-walks/09-bognor-regis-loop/index.html",
+      "/blog/2026-11-11-walks/10-stonehenge-to-salisbury-cathedral/index.html"
     ]
   }
 ]
