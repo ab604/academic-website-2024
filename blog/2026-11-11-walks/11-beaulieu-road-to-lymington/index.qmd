@@ -1,0 +1,93 @@
+---
+title: "Beaulieu Road to Lymington"
+description: "*Part of my [Autumn and Winter Walks 2026/27](../index.qmd).*"
+author:
+  - name: Alistair Bailey
+    url: https://ab604.uk
+date: 2026-12-28
+categories: [walks]
+citation:
+  url: https://ab604.uk/blog/2026-11-11-walks/11-beaulieu-road-to-lymington/
+draft: false
+toc: true
+image: img/beaulieu-road-to-lymington-route.webp
+image-alt: "Ordnance Survey map of a walk from Beaulieu Road station to Lymington Pier. It heads south-east across the heath and along the road to Beaulieu, follows the Beaulieu River to Buckler's Hard, then goes south to St Leonards Grange and west along the lanes parallel to the Solent, past Sowley, to finish at Lymington Pier."
+resources:
+  - "gpx/*.gpx"
+---
+
+**Monday 28^th^ December 2026**
+
+I confess I don't actually like the New Forest very much. I find it bland, and for some reason I can't put my finger on, often slightly depressing. However, it's easy for me to get to and I needed to get outdoors. After some prevarication I decided to walk from Beaulieu Road Station to Lymington Pier (@fig-bea-map) and left home at around 1110 to catch the 1131 train from Millbrook, changed at Southampton Central and arrived at Beaulieu Road to start my walk at around 1215. I'd plotted a route 21.3 km, estimated to take over 5 hours. With sunset at 1606 this meant I was racing against the light somewhat, but fortunately the skies were fairly clear and I only needed my head torch for the last couple of km.
+
+It was grey overhead as I began walking (@fig-bea-01), but the sun was already starting to break through about 15 minutes later when I stopped to drink my coffee (@fig-bea-02, @fig-bea-03). I did the part of this route from [Beaulieu village](https://en.wikipedia.org/wiki/Beaulieu,_Hampshire) back in the Spring of April 2023, and in June 2020 during the pandemic I wild camped near Beaulieu Road Station. I also spent a night on nearby Roundhill campsite in August 2019 a couple of months after my Dad had first gone into care. These were places I could easily get home from and drive down to Devon if a crisis occurred. This early part of my Dad's dementia was when he was confused and often distressed, but still able to speak and use a mobile phone. He'd call me usually several times a day - I think 12 times was the most - and it would usually be a variation on him wanting to know what had happened to him and why couldn't he just go home and be with his wife. He'd also try and call my Mum which would make her upset and angry. It took her a long time to accept that he had dementia, in part I think because she didn't want it to be true. This all came back to me as I was walking along the edge of the forest towards Beaulieu (@fig-bea-04) as I remember having one of those conversations with him where I went over all the events that had led to his current situation as I hiked to Roundhill campsite. He'd try to bargain with me as if there was a way to discuss his way out of the problem and back to his life before his illness. I did type his life story out for him and created a laminated reference for him and the carers, but due to his glaucoma and cataracts, reading was not an option much of the time. The calls became less frequent over time, but that period only ended in late 2022 as his ability to use a mobile phone ended and his capacity to speak declined.
+
+Anyway, much of the stretch from Beaulieu Road Station to Beaulieu village requires walking along the road which is not massive fun and made me appreciate the vulnerability of the animals to cars. A couple of donkeys approached me somewhat hopefully (@fig-bea-05), but as I saw on the signs, it's not only an offence to feed the donkeys and horses, it's also an offence to pet them. Which is sad as it's very tempting.
+
+I marched through Beaulieu village (@fig-bea-06), which has a cafe and toilets and onto [Buckler's Hard](https://en.wikipedia.org/wiki/Buckler%27s_Hard) (@fig-bea-07, @fig-bea-08, @fig-bea-10) where I had lunch by the Beaulieu River (@fig-bea-09). From there it was onto St Leonard's (@fig-bea-11, @fig-bea-12) and although it's all on road, the roads are very quiet (@fig-bea-14) and this is the best part of the walk for me. The sun had reached the golden hour (@fig-bea-15, @fig-bea-16, @fig-bea-17, @fig-bea-18) and with the Isle of Wight on the horizon on my left (@fig-bea-13, @fig-bea-19), lots of birds were starting to roost (@fig-bea-birds). I had a very brief glimpse of what I think was a [Marsh Harrier](https://www.rspb.org.uk/birds-and-wildlife/marsh-harrier), lots of [starlings](https://www.rspb.org.uk/birds-and-wildlife/starling), [long tailed tits](https://www.rspb.org.uk/birds-and-wildlife/long-tailed-tit), and I spent a few minutes watching a [Great Spotted Woodpecker](https://www.rspb.org.uk/birds-and-wildlife/great-spotted-woodpecker) hopping around tapping the bark.
+
+It was just about full dark when I arrived at Lymington Pier at about 1700 after 4 hours 51 minutes and 24.1 km walking. I got the train back to Southampton Central and arrived home at around 1835.
+
+OS Maps link: [OS Maps Beaulieu Road to Lymington Pier](https://explore.osmaps.com/route/33589490/beaulieu-road-to-lymington-pier?lat=50.82013&lon=-1.49213&zoom=12.8877&style=TopoAuto&type=2d)
+
+[Download the GPX file](gpx/BeaulieuRoadtoLymingtonPier.gpx){download="BeaulieuRoadtoLymingtonPier.gpx"}
+
+![Map of the Beaulieu Road to Lymington route. Grey is the plotted route and orange is what I actually did.](img/beaulieu-road-to-lymington-route.webp){#fig-bea-map fig-alt="Ordnance Survey map of a walk from Beaulieu Road station to Lymington Pier. It heads south-east across the heath and along the road to Beaulieu, follows the Beaulieu River to Buckler's Hard, then goes south to St Leonards Grange and west along the lanes parallel to the Solent, past Sowley, to finish at Lymington Pier."}
+
+::: {#fig-bea-birds layout-ncol="4"}
+![Marsh Harrier](img/birds/marsh-harrier.webp){fig-alt="A female Marsh Harrier, a dark brown bird of prey with a golden-brown crown and throat and long yellow legs, walking on stony ground."}
+
+![Starling](img/birds/starling.webp){fig-alt="A Starling, a glossy black bird with a green and purple sheen, pale speckles and a yellow bill, perched on a branch."}
+
+![Long-tailed Tit](img/birds/long-tailed-tit.webp){fig-alt="A Long-tailed Tit, a tiny round fluffy bird with a black and white head, stubby bill and pinkish flanks, perched on a twig and facing the camera."}
+
+![Great Spotted Woodpecker](img/birds/great-spotted-woodpecker.webp){fig-alt="A male Great Spotted Woodpecker, a black and white bird with a red patch on the back of its head and red under its tail, perched on a weathered stump."}
+
+Some of the birds I saw. Photos from Wikimedia Commons, cropped. Not my photos of course.
+:::
+
+::: small
+Image credits: [Marsh Harrier](https://commons.wikimedia.org/wiki/File:Western_marsh_harrier_(Circus_aeruginosus_aeruginosus)_female_Faiyum.jpg) and [Great Spotted Woodpecker](https://commons.wikimedia.org/wiki/File:Great_spotted_woodpecker_(Dendrocopos_major)_male_Drenthe.jpg) by Charles J. Sharp, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0); [Starling](https://commons.wikimedia.org/wiki/File:European_starling_in_CP_(33849).jpg) by Rhododendrites, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0); [Long-tailed Tit](https://commons.wikimedia.org/wiki/File:Long-tailed_Tit_(Aegithalos_caudatus),_Cumnor_Hill,_Oxford.jpg) by Charles J. Sharp, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).
+:::
+
+![Grey skies at Beaulieu Road at the start of the walk.](img/PXL_20261228_121515378.webp){#fig-bea-01 fig-alt="A road running into the distance beside a green verge lined with short wooden posts, with a red postbox on the left, a red phone box and a brick building under trees on the right, and open heath beyond under a grey sky."}
+
+![The sun starting to break through over the heath.](img/PXL_20261228_122818324.webp){#fig-bea-02 fig-alt="A narrow pale gravel path winding through dark brown heather towards a clump of bare trees on the skyline, under a large sky of broken cloud with patches of blue and the sun glowing through."}
+
+![I sat here under the bare trees at the edge of the heath and drank my coffee and ate some biscuits.](img/PXL_20261228_123109133.webp){#fig-bea-03 fig-alt="Large bare trees with twisting branches silhouetted against a bright, cloudy sky, standing on short green grass scattered with fallen leaves, with heath and distant woodland behind."}
+
+![The sun came out as I walked through the woods.](img/PXL_20261228_125421827.webp){#fig-bea-04 fig-alt="Low winter sun shining through bare branches, with a leaning silver birch on the right, a dark tree trunk on the left, green holly behind and rust-coloured bracken covering the ground."}
+
+![These two donkeys by the road on the way to Beaulieu came right up to me, nearly getting run over in the process. It's an offence to pet or feed them, but a little head rub is so tempting.](img/PXL_20261228_131533089.webp){#fig-bea-05 fig-alt="A shaggy dark brown donkey and a pale grey donkey standing on gravel beside a road, with a hedge and a long row of tall, slender bare trees lit by the sun on the far side."}
+
+![Looking across the water to Beaulieu.](img/PXL_20261228_133405704.webp){#fig-bea-06 fig-alt="A wide, calm stretch of water reflecting clouds and blue sky, with golden reeds on the left, a curving grassy bank on the right and red brick buildings among trees on the far shore."}
+
+![The path from Beaulieu to Buckler's Hard.](img/PXL_20261228_135718430.webp){#fig-bea-07 fig-alt="A long straight gravel path through woodland, with tall bare trees on both sides, one wrapped in ivy, dark conifers on the right and tiny figures in the distance."}
+
+![Boats on the Beaulieu River at Buckler's Hard.](img/PXL_20261228_141634040.webp){#fig-bea-08 fig-alt="Yachts, small dinghies and a boat with a bright orange cabin moored along pontoons on a calm river, with clumps of saltmarsh plants in the shallow water in the foreground and wooded hills behind."}
+
+![This was my lunch spot on the Beaulieu River bank at Buckler's Hard.](img/PXL_20261228_143301533.webp){#fig-bea-09 fig-alt="A green lawn with a curving concrete track, a small dark timber building and a bare tree beside a broad river dotted with moored motor boats and yachts, with a wooded far bank under a cloudy sky."}
+
+![Looking down the street at Buckler's Hard to the river.](img/PXL_20261228_143421908.webp){#fig-bea-10 fig-alt="A wide gravel track running down between green lawns and two rows of red brick cottages with tall chimneys, towards a river with moored boats and wooded hills beyond, with a few people walking."}
+
+![Fields after leaving Buckler's Hard.](img/PXL_20261228_143735755.webp){#fig-bea-11 fig-alt="A grassy gap between hedges opening onto a flat bright green field, with a line of bare trees on the horizon and sunlight breaking through layered cloud."}
+
+![The ruined tithe barn at St Leonards Grange.](img/PXL_20261228_145627133.webp){#fig-bea-12 fig-alt="The tall, ruined stone gable end of a barn with a single narrow window opening near the top, rising behind a tumbledown stone wall and bare shrubs beside a bend in a road."}
+
+![View over the Solent to the Isle of Wight.](img/PXL_20261228_150331862.webp){#fig-bea-13 fig-alt="A pale brown field behind a bramble hedge, with a strip of sea and the low hills of the Isle of Wight on the horizon, under blue sky and clouds edged with golden light."}
+
+![New Forest ponies grazing the verge.](img/PXL_20261228_150541008.webp){#fig-bea-14 fig-alt="Two chestnut brown ponies grazing a narrow grass verge between a hedge and a quiet lane, with the low sun behind clouds and a line of dark pines in the background."}
+
+![Trees silhouetted against the low sun.](img/PXL_20261228_151958565.webp){#fig-bea-15 fig-alt="Large bare trees with sprawling branches in black silhouette beside a dark lane, with a low golden sun and blue sky behind them."}
+
+![The sun going down over the fields.](img/PXL_20261228_152952755.webp){#fig-bea-16 fig-alt="A golden sun low on the horizon beneath a long bank of grey cloud, shining across a flat green field towards a line of dark trees, with blue sky above."}
+
+![A field of oil seed rape in December! I'm sure it's not supposed to be flowering now. That's climate change I guess.](img/PXL_20261228_153814555.webp){#fig-bea-17 fig-alt="A field of tall green plants with bright yellow flowers behind a strip of grass, with a row of dark conifers along the far edge and a pale blue sky with pink-tinged clouds."}
+
+![An oak at sunset.](img/PXL_20261228_155823338.webp){#fig-bea-18 fig-alt="A large bare oak leaning over a hedge beside a grassy field path, with an orange and pink sunset glowing on the horizon under grey cloud."}
+
+![Last of the light, with the Isle of Wight in the distance.](img/PXL_20261228_161213384.webp){#fig-bea-19 fig-alt="A wide field of green plants with scattered yellow flowers at dusk, with bare trees and a faint line of hills on the horizon beneath heavy grey cloud and a thin band of pale yellow light."}
+
+------------------------------------------------------------------------
+
+[← Previous: Stonehenge to Salisbury Cathedral](../10-stonehenge-to-salisbury-cathedral/index.qmd) · [All walks](../index.qmd)
