@@ -20,9 +20,9 @@ resources:
 
 This is a Saturday Walkers Club route, [walk number 48](https://www.walkingclub.org.uk/walk/whitchurch-to-andover/).
 
-I left home at 1010 and caught the train from Millbrook to Salisbury, and then from Salisbury to Whitchurch, starting my walk at 1215. I walked 22.32 km (13.87 miles) over 4hrs 22 minutes and then got the train home from Andover arriving home at 1845.
+I left home at 1010 and caught the train from Millbrook to Salisbury, and then from Salisbury to Whitchurch, starting my walk at 1215. I walked 22.32 km (13.87 miles) over 4hrs 22 minutes (@fig-whitchurch-map) and then got the train home from Andover arriving home at 1845.
 
-The route itself starts on the Test Way, the River Test being the other chalk river that forms the Solent estuary at Southampton along with the River Itchen. After Longparish, about half-way in, the route goes inland through a big wood and abandoned pig farm before coming out onto a hillside before descending into Andover.
+The route itself starts on the Test Way (@fig-whitchurch-02), the River Test being the other chalk river that forms the Solent estuary at Southampton along with the River Itchen. After Longparish (@fig-whitchurch-05, @fig-whitchurch-08), about half-way in, the route goes inland through a big wood (@fig-whitchurch-09, @fig-whitchurch-10) and abandoned pig farm before coming out onto a hillside before descending into Andover (@fig-whitchurch-11, @fig-whitchurch-12).
 
 [OS Maps Whitchurch to Andover](https://explore.osmaps.com/route/34460536/whitchurch-to-andover-walk-swcwalk?lat=51.21303&lon=-1.44862&zoom=12.1091&style=Leisure&type=2d)
 
